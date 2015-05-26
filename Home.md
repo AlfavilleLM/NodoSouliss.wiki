@@ -33,4 +33,10 @@ If you need them should also select the add-on:
 
 <**NS_03c1.jpg**>  
 
-Finally we define the base IP address, if the program calls (only asked to ethernet nodes), and assign the node address. After reviewing our selections, push the <_Accept_> key, we will display the following screen:
+Finally we define the base IP address, if the program ask (only asked to ethernet nodes), and assign the node address. After reviewing our selections, push the <_Accept_> key, we will display the following screen:  
+
+<**NS_04.jpg**>  
+
+In this new section shown we introduce each of the slots that we will use, defining: typical, input pins and input commands, output pins and output commands, fast execution time and execution time slow.  
+If the selected typical as timer, can be assigned in <_Timer_> column.  
+By default the program assign values for <_command input_>, <_command output_>, <_fast time_> and <_timer_> if exist.
