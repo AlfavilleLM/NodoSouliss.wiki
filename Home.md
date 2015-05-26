@@ -68,4 +68,7 @@ When they not needed more slots, push the <_No more slots_> key and the followin
 
 If push the <_Create sketch_> you will be asked for a name for the <.ino> file and location for it, and after selecting the sketch created will be saved according to your selection.  
 
-If you want to create a new sketch select <_Create new sketch_> from the main menu, repeating the same process explained here.
+If you want to create a new sketch select <_Create new sketch_> from the main menu, repeating the same process explained here.  
+
+# Customization sketch  
+
