@@ -11,4 +11,9 @@ The program also contains a miniguide of use and offers three languages for a mo
 # Installation  
 
 _NodoSouliss_ does not need installation, you should only download the <rar> file with the latest version and unpack it into the desired folder, although it is advisable to create a new folder for it.  
-Follow the souliss forum at  [foro souliss](http://groups.google.com/forum/#!forum/souliss) for to know when a new version is available.
+Follow the souliss forum at  [foro souliss](http://groups.google.com/forum/#!forum/souliss) for to know when a new version is available.  
+
+# IDE Description  
+
+When the <_NodoSouliss.exe_> program is launched the following window appears:  
+
