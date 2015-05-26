@@ -1,5 +1,5 @@
-* Introduction
-* Installation
-* IDE description
-* Creating a sketch
-* Customization sketch
+* [[Introduction|Introduction]]
+* [[Installation|Installation]]
+* [[IDE description|IDE description]]
+* [[Creating a sketch|Creating a sketch]]
+* [[Customization sketch|Customization sketch]]
