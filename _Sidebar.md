@@ -1,5 +1,5 @@
 * [[Introduction|introduction]]
 * [[Installation|installation]]
-* [[IDE description|wiki#ide-description]]
+* [[IDE description|ide-description]]
 * [[Creating a sketch|creating-a-sketch]]
 * [[Customization sketch|customization-sketch]]
