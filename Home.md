@@ -19,7 +19,7 @@ IDE consists of a main menu and a screen with three hidden blocks that will be v
 
 <**NS_13.jpg**>
 
-# Sketch creation  
+# Creating a sketch  
 
 When the <_NodoSouliss.exe_> program is launched the following window appears:  
 
