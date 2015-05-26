@@ -1,5 +1,5 @@
-Introduction
-Installation
-IDE description
-Creating a sketch
-Customization sketch
+* Introduction
+* Installation
+* IDE description
+* Creating a sketch
+* Customization sketch
