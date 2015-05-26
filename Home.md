@@ -39,4 +39,27 @@ Finally we define the base IP address, if the program ask (only asked to etherne
 
 In this new section shown we introduce each of the slots that we will use, defining: typical, input pins and input commands, output pins and output commands, fast execution time and execution time slow.  
 If the selected typical as timer, can be assigned in <_Timer_> column.  
-By default the program assign values for <_command input_>, <_command output_>, <_fast time_> and <_timer_> if exist.
+By default the program assign values for <_command input_>, <_command output_>, <_fast time_> and <_timer_> if exist.  
+This values can be changed.  
+
+Use the next images for understand the process:  
+
+<**NS_05.jpg**>  
+
+<**NS_06.jpg**>  
+
+<**NS_07.jpg**>  
+
+<**NS_08.jpg**>  
+
+<**NS_09.jpg**>  
+
+If all is correct and need create more slots, push the <_New slot_> key, and proceed as in the previous definition of slot.  
+
+When they not needed more slots, push the <_No more slots_> key and the following screen appears:  
+
+<**NS_12.jpg**>  
+
+If push the <_Create sketch_> you will be asked for a name for the <.ino> file and location for it, and after selecting the sketch created will be saved according to your selection.  
+
+If you want to create a new sketch select <_create new sketch_> from the main menu, repeating the same process explained here.
