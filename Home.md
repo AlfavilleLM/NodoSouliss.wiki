@@ -17,3 +17,20 @@ Follow the souliss forum at  [foro souliss](http://groups.google.com/forum/#!for
 
 When the <_NodoSouliss.exe_> program is launched the following window appears:  
 
+<**NS_01.jpg**>  
+
+In the main menu select <_Create a new sketch_>, and the following screen appears:  
+
+<**NS_03.jpg**>  
+
+Here, select the type of board used, the type of node to create and the interface used, as can be seen in the following images:  
+
+<**NS_03a.jpg**>  
+
+<**NS_03b.jpg**>  
+
+If you need them should also select the add-on:  
+
+<**NS_03c1.jpg**>  
+
+Finally we define the base IP address, if the program calls (only asked to ethernet nodes), and assign the node address. After reviewing our selections, push the <_Accept_> key, we will display the following screen:
