@@ -15,6 +15,12 @@ Follow the souliss forum at  [foro souliss](http://groups.google.com/forum/#!for
 
 # IDE Description  
 
+IDE consists of a main menu and a screen with three hidden blocks that will be visible as you go completing the previous one. The first section contains the general information of the node: map of pin used (Arduino UNO and compatible or Arduino MEGA), type of board used, node type, interface used, IP base address (if ethernet), node address and several add-on. In the second block are defined one by one all the slots that we will create for the node with the following data: typical used, input pins, command input, output pins output command, execution time and the value of timer (if any).  
+
+<**NS_13.jpg**>
+
+# Sketch creation  
+
 When the <_NodoSouliss.exe_> program is launched the following window appears:  
 
 <**NS_01.jpg**>  
@@ -62,4 +68,4 @@ When they not needed more slots, push the <_No more slots_> key and the followin
 
 If push the <_Create sketch_> you will be asked for a name for the <.ino> file and location for it, and after selecting the sketch created will be saved according to your selection.  
 
-If you want to create a new sketch select <_create new sketch_> from the main menu, repeating the same process explained here.
+If you want to create a new sketch select <_Create new sketch_> from the main menu, repeating the same process explained here.
